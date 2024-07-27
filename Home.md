@@ -1,5 +1,18 @@
 Welcome to the ABC_ub_particles wiki!
 
+micro particles by Microbsöchær PARIS DB'RAiN SCENE ... performance on theme SERVO d'bRÄiN at time MOCiK [🎶 Music] & Chemical Composites 
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+interactive remembäring of 🧠 IngeniEuRiCÅ$  [IngeniEuRiCod] вinformation at Binär KB ი.ბ.
+
+https://barionleg.github.io/ABC_ub_particles/index2.html
+
+![image](https://github.com/user-attachments/assets/ea108111-a455-4781-abc7-9d3f174a51d3)
+
+https://barionleg.github.io/ABC_ub_particles/index.html
+
+![image](https://github.com/user-attachments/assets/c24291dd-875a-427e-9a90-479e98275ed1)
+
+
 
 https://github.com/barionleg/interactive-particles mm
 
