@@ -10,8 +10,7 @@ https://barionleg.github.io/ABC_ub_particles/index2.html
 
 https://barionleg.github.io/ABC_ub_particles/index.html
 
-![image](https://github.com/user-attachments/assets/c24291dd-875a-427e-9a90-479e98275ed1)
-
+![image](https://github.com/user-attachments/assets/95fd1e0a-6a2f-4756-b985-496b920de40b)
 
 
 https://github.com/barionleg/interactive-particles mm
