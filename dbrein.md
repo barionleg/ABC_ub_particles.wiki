@@ -1,4 +1,5 @@
-Welcome to the dbrein wiki!
+[Welcome to the dbrein wiki!
+](https://github.com/aibolem/dbrein/wiki)
 
 https://aibolem.github.io/dbrein/FrontEnd/indnex5.html
 
