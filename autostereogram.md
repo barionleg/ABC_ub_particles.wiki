@@ -14,3 +14,10 @@ https://www.arte.tv/fr/videos/111661-000-A/un-joyau-a-la-francaise-la-cathedrale
 
 ![image](https://github.com/user-attachments/assets/d71d2073-18f8-49a6-bec8-bd4c3a0dabab)
 ![image](https://github.com/user-attachments/assets/5ac3e7cf-baad-4a3c-9a81-7b970c93b594)
+
+https://en.wikipedia.org/wiki/Autostereogram
+
+![image](https://github.com/user-attachments/assets/25f1f9fd-7e04-4e48-8688-1931e0ace9b8)
+
+
+[på 🚃RÅm dჼÅNjouAჼ](https://www.bonjour-ratp.fr/stations-metro/wagram/)
