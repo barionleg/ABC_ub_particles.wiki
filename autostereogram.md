@@ -8,7 +8,7 @@ https://barionleg.github.io/autostereogram/
 
 OBS! avoid contrefaçon! 
 
-idè för att "sälja" åt de:
+idè för att "sälja" fritt åt de:
 
 https://www.arte.tv/fr/videos/111661-000-A/un-joyau-a-la-francaise-la-cathedrale-de-cologne/
 
