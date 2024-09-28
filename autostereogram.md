@@ -19,5 +19,9 @@ https://en.wikipedia.org/wiki/Autostereogram
 
 ![image](https://github.com/user-attachments/assets/25f1f9fd-7e04-4e48-8688-1931e0ace9b8)
 
+махн²оглазая d'вÅbobA: https://www.sciencenews.org/article/jumping-spider-vision-eyes-color-senses-hearing-mating-courtship
+
+![image](https://github.com/user-attachments/assets/6d4ec6d9-5f48-4363-810d-f457df753f55)
+
 
 [på 🚃RÅm dჼÅNjouAჼ](https://www.bonjour-ratp.fr/stations-metro/wagram/)
