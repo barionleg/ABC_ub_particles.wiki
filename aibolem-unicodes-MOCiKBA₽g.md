@@ -11,3 +11,11 @@ https://aibolem.github.io/unicodes/unicode.html#x1d100
 txh тО:
 
 ftp://ftp.unicode.org/Public/UNIDATA/UnicodeData.txt
+
+🍖 OBS! innan du läser det, lärn, eller bli född i *Д'вАРgинаЛ ФизикАХимиЯ 🥡 енАД dialektet d'wordginal Physic Chemie enad ძialecteтО* län!
+
+Tack!
+
+ЭтО ниет про невменяемую нотацию
+
+https://ru.wikipedia.org/wiki/Невменная_нотация
