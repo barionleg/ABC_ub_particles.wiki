@@ -1,5 +1,4 @@
-# [Welcome to the barionleg eo-readlex wiki!
-](https://github.com/barionleg/eo-readlex/wiki)
+# [Welcome to the barionleg eo-readlex wiki!](https://github.com/barionleg/eo-readlex/wiki)
 
 ## barionleg eo‐readlex
 
