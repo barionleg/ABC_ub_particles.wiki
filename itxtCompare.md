@@ -22,3 +22,8 @@ https://barionleg.github.io/itxtCompare/intertextFinder/
 
 ![image](https://github.com/user-attachments/assets/061f9583-1230-468b-8631-f0acd3725978)
 ![image](https://github.com/user-attachments/assets/d8bcd7a2-19c8-4f4d-b63d-2b7a4cb963af)
+
+https://barionleg.github.io/itxtCompare/visuLexique/index.html
+
+![image](https://github.com/user-attachments/assets/0519de2c-788d-43f5-8c5a-ad466bc2c34d)
+
