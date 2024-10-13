@@ -371,5 +371,6 @@ CSS свойство :first-letter позволяет обойтись без л
 
 ![image](https://github.com/user-attachments/assets/c82e3713-bcc2-4657-94e7-95427b620bc8)
 
+next challenge: ÖჼӬ̄€₽ᵸ©°de
 
 2024.09.29.  15:01 ☀ SunDay 
