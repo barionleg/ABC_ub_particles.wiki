@@ -10,6 +10,11 @@ https://barionleg.github.io/mz-svg/docs/index.html
 
 https://github.com/aibolem/dbrein/blob/main/mzSVg/
 
+https://aibolem.github.io/dbrein/mzSVg/mzSVg.html
+
+![image](https://github.com/user-attachments/assets/d133664b-4d02-40ba-841f-5766d6108553)
+
+
 # mzSVg
 
 over dere is https://barionleg.github.io/mz-svg/docs/index.html too
