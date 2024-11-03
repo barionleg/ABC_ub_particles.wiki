@@ -68,7 +68,16 @@ Related topics
 [v](https://en.wikipedia.org/wiki/Template:Greek_alphabet_sidebar)[t](https://en.wikipedia.org/wiki/Template_talk:Greek_alphabet_sidebar)[e](https://en.wikipedia.org/wiki/Special:EditPage/Template:Greek_alphabet_sidebar)
 
 _______________________________________________________________________________
+<html>
+<body>
+<!--StartFragment-->
+Name | Greek Letter | Bold | Italic | Bold Italic | Sans-Serif Bold | Sans-Serif Bold Italic | APL | Double struck bold | Unicode variants or similar
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
+Α α | 𝚨 𝛂 | 𝛢 𝛼 | 𝜜 𝜶 | 𝝖 𝝰 | 𝞐 𝞪 | ⍺ ⍶
 
+<!--EndFragment-->
+</body>
+</html>
 <html>
 <body>
 <!--StartFragment-->
@@ -101,9 +110,9 @@ Beta | Β β ϐ ᵝ ᵦ | 𝚩 𝛃 | 𝛣 𝛽 | 𝜝 𝜷 | 𝝗 𝝱 | 𝞑 �
 </body>
 </html>
 
+_____________________________________________________________________________
 
-
-
+✖ 
 
 
 
@@ -677,4 +686,5 @@ See also
 [Phi](https://en.wikipedia.org/wiki/Phi)	Φ φ ϕ	𝚽 𝛗 𝛟	𝛷 𝜑 𝜙	𝜱 𝝋 𝝓	𝝫 𝞅 𝞍	𝞥 𝞿 𝟇			
 [Chi](https://en.wikipedia.org/wiki/Chi_(letter))	Χ χᵡᵪ☧	𝚾 𝛘	𝛸 𝜒	𝜲 𝝌	𝝬 𝞆	𝞦 𝟀			
 [Psi](https://en.wikipedia.org/wiki/Psi_(Greek))	Ψ ψ ᴪ	𝚿 𝛙	𝛹 𝜓	𝜳 𝝍	𝝭 𝞇	𝞧 𝟁			
-[Omega](https://en.wikipedia.org/wiki/Omega)	Ω ω ꭥ	𝛀 𝛚	𝛺 𝜔	𝜴 𝝎	𝝮 𝞈	𝞨 𝟂	⍵ ⍹		U+2126 Ω OHM SIGN, U+2127 ℧ INVERTED OHM SIGN
+[Omega](https://en.wikipedia.org/wiki/Omega)	Ω ω ꭥ	𝛀 𝛚	𝛺 𝜔	𝜴 𝝎	𝝮 𝞈	𝞨 𝟂	⍵ ⍹		U+2126 Ω OHM SIGN, U+2127 ℧ INVERTED OHM SIGNName	Greek Letter	Bold	Italic	Bold Italic	Sans-Serif Bold	Sans-Serif Bold Italic	APL	Double struck bold	Unicode variants or similar
+[Alpha](https://en.wikipedia.org/wiki/Alpha)	Α α	𝚨 𝛂	𝛢 𝛼	𝜜 𝜶	𝝖 𝝰	𝞐 𝞪	⍺ ⍶
