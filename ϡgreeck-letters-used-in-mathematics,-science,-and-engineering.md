@@ -1,6 +1,6 @@
 https://github.com/barionleg/ABC_ub_particles/wiki/
 
-# greeck letters used in mathematics, science, and engineering
+# ϡgreeck letters used in mathematics, science, and engineering
 
 
 
