@@ -1,3 +1,6 @@
+![image](https://github.com/user-attachments/assets/6e9d8016-d623-4fff-9401-0b5adeb9579d)
+
+
 https://github.com/barionleg/ABC_ub_particles/wiki/apache_maven
 
 оПАсхе мАвен
@@ -6,7 +9,9 @@ https://github.com/barionleg/ABC_ub_particles/wiki/apache_maven
 https://maven.apache.org/install.html
 
 
-![image](https://github.com/user-attachments/assets/6e9d8016-d623-4fff-9401-0b5adeb9579d)
+
+![image](https://github.com/user-attachments/assets/a5e6c251-292b-443a-8372-792c4d0cb58c)
+
 
 
 
