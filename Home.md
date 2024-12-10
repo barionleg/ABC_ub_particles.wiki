@@ -6,6 +6,9 @@ https://barionleg.github.io/ABC_ub_particles/nyndex.html
 
 ![image](https://github.com/user-attachments/assets/b6c94289-6230-4ffd-9a0d-5b04c3e80ab9)
 
+тО remembar what our grandparants mind, need mergning and to travel to our places in ₽_Rußi mm [тОgether or I initiate other *gPy3uR*]
+
+https://barionleg.github.io/ABC_ub_particles/images/list_t2_db_p4_2400x1695.png
 
 https://www.w3profile.com/ard
 
