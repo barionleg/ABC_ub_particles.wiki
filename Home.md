@@ -20,7 +20,7 @@ https://barionleg.github.io/ABC_ub_particles/gouda.html
 
 ![image](https://github.com/user-attachments/assets/12496387-e432-425b-990e-17e7f5f4c7c9)
 
-
+https://stackoverflow.com/questions/50672463/leaflet-is-not-showing-control-extend-data-in-ie-safari-till-a-move-or-click-on
 
 https://github.com/barionleg/interactive-particles mm
 
