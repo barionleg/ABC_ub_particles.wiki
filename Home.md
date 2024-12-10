@@ -28,9 +28,13 @@ https://www.nps.gov/labe/learn/news/night-sky-maps-and-images.htm
 
 https://github.com/barionleg/vue-particles
 
-https://github.com/barionleg/generative
+https://barionleg.github.io/generative/ellipse/index.html
 
-https://github.com/barionleg/generative
+![image](https://github.com/user-attachments/assets/3793d677-e6ba-4f25-b820-bd6b0bf6a3c8)
+
+https://barionleg.github.io/generative/particles/index.html
+
+![image](https://github.com/user-attachments/assets/68ed4b62-7fd9-4923-8aef-403e963bd06e)
 
 https://bost.ocks.org/mike/
 
@@ -42,7 +46,9 @@ http://www.brl.org/flashcards/index.html
 
 https://github.com/aibolem/highlight.js
 
-https://github.com/barionleg/generative
+https://github.com/barionleg/generative/fiber/index.html
+
+![image](https://github.com/user-attachments/assets/789578f5-8eb8-48b8-9ca2-cd146687b3a6)
 
 [OBS! Old Home moved 🎥 
 ](https://github.com/barionleg/ABC_ub_particles/wiki/old-homes)
