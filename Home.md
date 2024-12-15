@@ -4,6 +4,9 @@
 
 https://en.wikipedia.org/wiki/Well-known_text_representation_of_geometry
 
+[About WKT Strings
+](https://github.com/aibolem/CartoCosmos_pn/wiki/CartoCosmoS-&-manual-redigering)
+
 [![image](https://github.com/user-attachments/assets/6d0f25c5-b19a-4fae-9ba0-ce64f5aa06ec)
 ](https://en.wikipedia.org/wiki/Double-precision_floating-point_format)
 
