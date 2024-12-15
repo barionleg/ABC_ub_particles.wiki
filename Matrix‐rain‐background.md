@@ -1,5 +1,5 @@
 [Welcome to the Matrix-rain-background wiki!
-](https://github.com/barionleg/Matrix-rain-background/wiki/_new)
+](https://github.com/barionleg/Matrix-rain-background/wiki/)
 
 https://barionleg.github.io/Matrix-rain-background/
 
