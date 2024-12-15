@@ -27,3 +27,9 @@ https://aibolem.github.io/conlanging-solresol-austereich/bARdo/solrela_f.html
 # comparot
 
 https://aibolem.github.io/conlanging-solresol-austereich/bARdo/solresol_II/comparot/index.htm
+
+# SPARTICLESCONF
+
+https://github.com/aibolem/dbrein/tree/main/FrontEnd/particonf
+
+https://github.com/aibolem/dbrein/blob/main/FrontEnd/particonf/sparticles.js
