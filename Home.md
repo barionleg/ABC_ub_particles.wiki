@@ -24,7 +24,7 @@ https://www.w3profile.com/ard
 
 micro particles by Microbsöchær PARIS DB'RAiN SCENE ... performance on theme SERVO d'bRÄiN at time MOCiK [🎶 Music] & Chemical Composites 
 cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
-interactive remembäring of 🧠 IngeniEuRiCÅ$  [IngeniEuRiCod] вinformation at Binär KB ი.ბ.
+interactive remembäring [remembæringeჼიEuЯR] of 🧠 IngeniEuRiCÅ$  [IngeniEuRiCod] вinformation at Binär KB ი.ბ.
 
 https://barionleg.github.io/ABC_ub_particles/index.html
 
