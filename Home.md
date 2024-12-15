@@ -1,6 +1,11 @@
 ## [Welcome to the ABC_ub_particles wiki!](https://github.com/barionleg/ABC_ub_particles/wiki)
 
-### med stalin.css scriptet
+### med [stalin.css](https://github.com/barionleg/ABC_ub_particles/blob/master/ibstalin.css) scriptet
+
+https://en.wikipedia.org/wiki/Well-known_text_representation_of_geometry
+
+[![image](https://github.com/user-attachments/assets/6d0f25c5-b19a-4fae-9ba0-ce64f5aa06ec)
+](https://en.wikipedia.org/wiki/Double-precision_floating-point_format)
 
 https://barionleg.github.io/ABC_ub_particles/nyndex.html
 
