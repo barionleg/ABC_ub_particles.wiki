@@ -1,4 +1,10 @@
-Welcome to the swi wiki!
+[Welcome to the swi wiki!
+](https://github.com/barionleg/swi/wiki/Home/)
+
+clickeble text with link on:
+
+https://barionleg.github.io/swi/andlesstittless/index5.html
+
 
 https://github.com/barionleg/death-star mm
 
