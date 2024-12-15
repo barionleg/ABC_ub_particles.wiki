@@ -1,6 +1,6 @@
 ## [Welcome to the ABC_ub_particles wiki!](https://github.com/barionleg/ABC_ub_particles/wiki)
 
-### med [stalin.css](https://github.com/barionleg/ABC_ub_particles/blob/master/ibstalin.css) scriptet
+### med [i.b.stalin.css](https://github.com/barionleg/ABC_ub_particles/blob/master/ibstalin.css) scriptet
 
 https://en.wikipedia.org/wiki/Well-known_text_representation_of_geometry
 
