@@ -6,10 +6,19 @@ https://aibolem.github.io/spacekit/examples/saturn/index.html
 [![image](https://github.com/aibolem/spacekit/assets/102619282/a7e90d9f-38fe-49c2-9fe1-3613a1ab61aa)
 ](https://aibolem.github.io/spacekit/examples/saturn/index.html)
 
+https://astronomical.fandom.com/wiki/List_of_nearest_terrestrial_extrasolar_planets
+
 https://en.wikipedia.org/wiki/List_of_nearest_exoplanets
+
+![image](https://github.com/user-attachments/assets/41099494-65bd-4107-96b5-20b547294380)
 
 ![250lys](https://github.com/user-attachments/assets/90eeb095-45b7-4388-8546-013b71baee3b)
 
+https://exoplanetarchive.ipac.caltech.edu/cgi-bin/atmospheres/nph-firefly?atmospheres
+
+https://exoplanetarchive.ipac.caltech.edu/overview/GJ%200680
+
+https://barionleg.github.io/sunburst-chart/example/planets/indexII.html
 
 GTM‐NXV5HFPP  
 
