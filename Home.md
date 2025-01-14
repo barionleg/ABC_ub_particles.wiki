@@ -1,6 +1,6 @@
 ## [Welcome to the ABC_ub_particles wiki!](https://github.com/barionleg/ABC_ub_particles/wiki)
 
-[HJÄRNVÄgEN ](https://raw.githubusercontent.com/barionleg/ABC_ub_particles/refs/heads/master/atwindex_hj%C3%A4rnv%C3%A4g.PNG)
+![HJÄRNVÄgEN ](https://raw.githubusercontent.com/barionleg/ABC_ub_particles/refs/heads/master/atwindex_hj%C3%A4rnv%C3%A4g.PNG)
 
 
 HJÄRNVÄgEN.SVg
