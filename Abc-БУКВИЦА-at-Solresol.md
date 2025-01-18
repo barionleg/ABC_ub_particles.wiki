@@ -1,6 +1,6 @@
 # [БУКВИЦА ʚଓ](https://github.com/aibolem/conlanging-solresol-austereich/wiki/abc-bukvica/)
 
-# ₾იбᵉ AიიÅ ཧ აﻩ
+# ₾იб[ᵉ](https://sv.wikipedia.org/wiki/E) AიიÅ ཧ აﻩ 
 
 
 https://aibolem.github.io/conlanging-solresol-austereich/bukvica/index.html
