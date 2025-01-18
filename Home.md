@@ -1,5 +1,16 @@
 ## [Welcome to the ABC_ub_particles wiki!](https://github.com/barionleg/ABC_ub_particles/wiki)
 
+石墨文档   bARyongenesis d'bA℞იꙮᵸ²°gæჼᵉsis
+
+მუსიეშაინბიოლქ 
+
+мосиешайнвиолс
+
+https://cloud.huawei.com/
+
+![image](https://github.com/user-attachments/assets/1ef70a49-9a3b-4ff7-986a-aefb913d60b2)
+
+
 [HJÄRNVÄg](https://raw.githubusercontent.com/barionleg/ABC_ub_particles/refs/heads/master/atwindex_hj%C3%A4rnv%C3%A4g.PNG)
 
 ![HJÄRNVÄg](https://raw.githubusercontent.com/barionleg/ABC_ub_particles/refs/heads/master/atwindex_hj%C3%A4rnv%C3%A4g.PNG)
