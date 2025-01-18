@@ -1,4 +1,6 @@
+https://github.com/barionleg/ABC_ub_particles/wiki/unicode%E2%80%90runor/
 
+https://miro.com/app/board/uXjVLrmR9fk=/
 
 
 https://sv.wikipedia.org/wiki/Unicode-runor
