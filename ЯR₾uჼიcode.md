@@ -1535,3 +1535,6 @@ https://sv.wikipedia.org/wiki/Unicode-runor
 </td>
 <td><a href="/wiki/Franks_Casket" title="Franks Casket">Franks Casket</a> kryptogramruna
 </td></tr></tbody></table>
+
+[Runicode.pdf](https://github.com/user-attachments/files/18465745/Runicode.pdf)
+
