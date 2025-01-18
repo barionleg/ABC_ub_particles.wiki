@@ -1,5 +1,7 @@
 # [БУКВИЦА ʚଓ](https://github.com/aibolem/conlanging-solresol-austereich/wiki/abc-bukvica/)
 
+ﻩიიÅ
+
 https://aibolem.github.io/conlanging-solresol-austereich/bukvica/index.html
 
 https://barionleg.github.io/dropcap.js/dropcap-demo2.html
