@@ -4,6 +4,8 @@ https://github.com/barionleg/ABC_ub_particles/wiki/webxr
 ![image](https://github.com/user-attachments/assets/31acb53a-3d05-420b-9c51-e3e9ca649fd7)
 
 
+![image](https://github.com/user-attachments/assets/185294a4-2cdf-49f4-bd8c-0027d4951fe2)
+
 
 https://sketchfab.com/3d-models/tractography-from-mri-20-4d60338204194a76829a768f8e8b674b
 
