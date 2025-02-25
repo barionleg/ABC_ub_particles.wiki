@@ -1,6 +1,7 @@
-https://github.com/aibolem/unicodes/wiki/
+# [Aibolem unicodes MOCiKBA₽g](https://github.com/aibolem/unicodes/wiki/)
 
-italic *M©iKBA₽g*
+
+  aibolem unicodes ტი italic *M©iKBA₽g*
 
 тОДay found whole hole in d'ßunicode
 
