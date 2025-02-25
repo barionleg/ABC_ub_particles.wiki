@@ -1,5 +1,7 @@
 [Welcome to the kruk 🔤 буквица u знаменный (распев) Бурдон (мосика leater MOCKBA_₽ение by public: быдло) wiki!
-](https://github.com/barionleg/kruk/wiki/_new)
+](https://github.com/barionleg/ABC_ub_particles/wiki/ABC-bukvica-at-kruk-🔤-буквица)
+
+https://github.com/barionleg/kruk/wiki/
 
 https://barionleg.github.io/kruk/
 
