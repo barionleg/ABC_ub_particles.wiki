@@ -344,6 +344,18 @@ https://github.com/aibolem/unicodes/wiki
 
 [UNICOdE2](https://github.com/aibolem/unicodes/wiki#:~:text=public/index.html-,UNICOdE%202,-https%3A//aibolem.github)
 
+___
+___
+
+[🔤 буквица u знаменный (распев) Бурдон (мосика leater MOCKBA_₽ение by public: быдло) wiki!](https://github.com/barionleg/ABC_ub_particles/wiki/ABC-bukvica-at-kruk-%F0%9F%94%A4-%D0%B1%D1%83%D0%BA%D0%B2%D0%B8%D1%86%D0%B0)
+
+https://barionleg.github.io/kruk/
+
+![image](https://github.com/user-attachments/assets/1ea781f2-7f9a-4020-836c-6f1949635e46)
+
+___
+___
+
 more on: https://github.com/aibolem/A_SPEc/wiki  most parts will arrive! cant say soon or when, so well f.r.i.e.n.d.s. of my mind or Sciense are busy to eat ... *Just eat, like Snoopy says! ჼOPSCH HAPOdy = БОРЩ НАРОДУ u.bæR𝄐*
 
 БОРЩ is great meat soup with Creme Fraische; ЩИ is simple then БОРЩ , but about tastes in a mounth no debats! it individual! How my fater says: გემოვნებაზე დავა გამორიცხულია და მიუღებელია ... 
