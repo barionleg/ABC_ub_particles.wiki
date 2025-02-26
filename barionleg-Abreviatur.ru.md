@@ -336,6 +336,11 @@ https://barionleg.github.io/Abreviatur-ru/
 
 ![image](https://github.com/user-attachments/assets/0cba74d8-1a5a-4542-9caa-3b736ee35f2e)
 
+https://aibolem.github.io/unicodes/unicode.html#x1d100
+
+![image](https://github.com/user-attachments/assets/021f5943-d0e6-48b8-963e-30640217aafe)
+
+
 more on: https://github.com/aibolem/A_SPEc/wiki  most parts will arrive! cant say soon or when, so well f.r.i.e.n.d.s. of my mind or Sciense are busy to eat ... *Just eat, like Snoopy says! ჼOPSCH HAPOdy = БОРЩ НАРОДУ u.bæR𝄐*
 
 БОРЩ is great meat soup with Creme Fraische; ЩИ is simple then БОРЩ , but about tastes in a mounth no debats! it individual! How my fater says: გემოვნებაზე დავა გამორიცხულია და მიუღებელია ... 
