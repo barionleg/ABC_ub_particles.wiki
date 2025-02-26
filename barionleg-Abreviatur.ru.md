@@ -340,6 +340,9 @@ https://aibolem.github.io/unicodes/unicode.html#x1d100
 
 ![image](https://github.com/user-attachments/assets/021f5943-d0e6-48b8-963e-30640217aafe)
 
+https://github.com/aibolem/unicodes/wiki
+
+[UNICOdE2](https://github.com/aibolem/unicodes/wiki#:~:text=public/index.html-,UNICOdE%202,-https%3A//aibolem.github)
 
 more on: https://github.com/aibolem/A_SPEc/wiki  most parts will arrive! cant say soon or when, so well f.r.i.e.n.d.s. of my mind or Sciense are busy to eat ... *Just eat, like Snoopy says! ჼOPSCH HAPOdy = БОРЩ НАРОДУ u.bæR𝄐*
 
