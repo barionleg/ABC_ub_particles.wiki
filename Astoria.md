@@ -5,6 +5,8 @@
 
 тОчкА Арк вк тОчкА АРрх [АРпх]
 
+E:\Users\XTreme.ws\Downloads\Astoria\Apk2Appx_Converter_v2.3.5\Output\AsteroidAlert  21/09/23
+
 https://aibolem.github.io/astoria/index.html
 
 
