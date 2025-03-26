@@ -2,11 +2,11 @@
 
 [iklm.rf.gd](https://iklm.rf.gd)
 
-石墨文档   bARyongenesis d'bA℞იꙮᵸ²°gæჼᵉsis
+石墨文档   [bARyongenesis](https://de.wikipedia.org/wiki/Baryogenese) d'bA℞იꙮᵸ²°gæჼᵉsis
 
-მუსიეშაინბიოლქ 
+[მუსიეშაინბიოლქ 
 
-мосиешайнвиолс
+мосиешайнвиолс Baryonen_Å_symmetrie = dbÅRyoneჼ Ångströmm mättad *СиметРuАЯR*](https://de.wikipedia.org/wiki/Baryonenasymmetrie)
 
 https://cloud.huawei.com/
 
