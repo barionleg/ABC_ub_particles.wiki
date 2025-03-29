@@ -129,5 +129,7 @@ https://barionleg.github.io/ABC_ub_particles/index3.html
 
 file:///E:/Users/XTreme.ws/Pictures/Solar%20Audio/Submarine/TexColourt.html
 
+[Winner](https://barionleg.github.io/ABC_ub_particles/) of [1987 & 1988 ARCHiTEQт Biennale](http://www.architectrichardengland.com/index.php/about/) Tбlics (₾) & Sofia (B)
 
-
+[![image](https://github.com/user-attachments/assets/4e61b9f4-13f2-4a30-9468-ed1f29160b15)
+](http://www.architectrichardengland.com/index.php/about/)
