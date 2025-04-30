@@ -2,6 +2,8 @@
 
 # ₾იб[ᵉ](https://sv.wikipedia.org/wiki/E) AიიÅ ཧ აﻩ 
 
+# [ʁ Rotated_letters ](https://en.wikipedia.org/wiki/Rotated_letter)
+
 
 https://aibolem.github.io/conlanging-solresol-austereich/bukvica/index.html
 
