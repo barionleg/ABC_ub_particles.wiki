@@ -17,6 +17,6 @@ ftp://ftp.unicode.org/Public/UNIDATA/UnicodeData.txt
 
 Tack!
 
-ЭтО ниет про невменяемую нотацию
+ЭтО нииет про невменяемую нотацию
 
 https://ru.wikipedia.org/wiki/Невменная_нотация
