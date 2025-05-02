@@ -1,12 +1,18 @@
-## [Welcome to the ABC_ub_particles wiki!](https://github.com/barionleg/ABC_ub_particles/wiki)
+## [Welcome to the ABC_ub_particles_WKT_Strings wiki!](https://github.com/barionleg/ABC_ub_particles/wiki)
+
+### med [i.b.stalin.css](https://github.com/barionleg/ABC_ub_particles/blob/master/ibstalin.css) scriptet
+
+https://en.wikipedia.org/wiki/Well-known_text_representation_of_geometry
+
+# [About WKT Strings](https://github.com/aibolem/CartoCosmos_pn/wiki/CartoCosmoS-&-manual-redigering) & https://cartocosmos.readthedocs.io/en/latest/manual.html#instructions
+
+[![image](https://github.com/user-attachments/assets/6d0f25c5-b19a-4fae-9ba0-ce64f5aa06ec)](https://en.wikipedia.org/wiki/Double-precision_floating-point_format)
 
 [iklm.rf.gd](https://iklm.rf.gd)
 
 石墨文档   [bARyongenesis](https://de.wikipedia.org/wiki/Baryogenese) d'bA℞იꙮᵸ²°gæჼᵉsis
 
-[მუსიეშაინბიოლქ 
-
-мосиешайнвиолс Baryonen_Å_symmetrie = dbÅRyoneჼ Ångströmm mättad *СиметРuАЯR*](https://de.wikipedia.org/wiki/Baryonenasymmetrie)
+[მუსიეშაინბიოლქ мосиешайнвиолс Baryonen_Å_symmetrie = dbÅRyoneჼ Ångströmm mättad *СиметРuАЯR*](https://de.wikipedia.org/wiki/Baryonenasymmetrie)
 
 https://cloud.huawei.com/
 
@@ -42,8 +48,7 @@ https://en.wikipedia.org/wiki/Well-known_text_representation_of_geometry
 
 & https://cartocosmos.readthedocs.io/en/latest/manual.html#instructions
 
-[![image](https://github.com/user-attachments/assets/6d0f25c5-b19a-4fae-9ba0-ce64f5aa06ec)
-](https://en.wikipedia.org/wiki/Double-precision_floating-point_format)
+[![image](https://github.com/user-attachments/assets/6d0f25c5-b19a-4fae-9ba0-ce64f5aa06ec)](https://en.wikipedia.org/wiki/Double-precision_floating-point_format)
 
 https://barionleg.github.io/ABC_ub_particles/nyndex.html
 
@@ -121,13 +126,11 @@ https://barionleg.github.io/ABC_ub_particles/index3.html
 
 
 
-
-
 ![image](https://github.com/user-attachments/assets/ce9abf59-4db6-4123-9224-2190325aa4b0)
 
 ![image](https://github.com/user-attachments/assets/77967f60-cba5-4973-a309-c422512879ad)
 
-file:///E:/Users/XTreme.ws/Pictures/Solar%20Audio/Submarine/TexColourt.html
+file:///E:/Users/***/Pictures/Solar%20Audio/Submarine/TexColourt.html
 
 [Winner](https://barionleg.github.io/ABC_ub_particles/) of [1987 & 1988 ARCHiTEQт Biennale](http://www.architectrichardengland.com/index.php/about/) Tбlics (₾) & Sofia (₿)
 
