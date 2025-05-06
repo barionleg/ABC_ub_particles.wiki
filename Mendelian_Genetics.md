@@ -11,6 +11,9 @@ see: https://github.com/barionleg/ABC_ub_particles/wiki
 
 https://github.com/aibolem/mendross/wiki
 
+შევისწავლოდ სისხლის ჯგუფებიმ როგორც გენესისის ლინკები https://ru.wikipedia.org/wiki/Группа_крови ყოველგვარი ზიზღისა და სიძულვილის გარეშე, ანუ სწავლა სიბერემდე = გენეტიკური კავშირების ჰარმონიული მრავალფეროვნება და გენეტიკური კავშირის დროს შემოტვირთულ განტვირთული d'bჹinФоРмаА©µЯR, რისი გამტარიანობის საშუალება ნერვიულ სენსორიკის დაბოლოებებს აქვს ... 
+... ამიტომ ვვარაუდობენ, რომ ხელოვნური განაყოფიერებისას, როდესაც მამრის და მდედრის ნერვიული დაბოლოებები ერთმანეთთან კონტაკტის დეფიციტს განიცდის, ემბრიონში შეზღუდული რაოდენობის ინფორმაცია გადავა, ვიდრე ბუნებრივი ინჟექციისა და d'bARgenseQuen©y დროს, სრული დვორგაზმის განცდითურთ (ხელოვნური სტიმულატორით შედეგი გაცილებით განსხვავდება ვინძლოw), სადაც ვვარაუდობენ გრძნობათა ბუკეტი გადადის. სავარაუდოდ ამის გამო შეუძლებელია ძალით რაიმე გენინფოს მიღება ძალადობრივი გზით ...
+
 [![image](https://github.com/user-attachments/assets/f13912ba-189b-4d50-a8b6-44de1acd0793)
 ](https://web.archive.org/web/20180822234319/http://mendross.com/gentein)
 
@@ -71,3 +74,6 @@ Or:
 - `/lib/Mendross.pm` contains the only controller written as a perl module, it contains all the logic behind mendross. 
 - `/bin/app.psgi` is the perldancer server file
 - `/public` contains CSS and JS static files (including Materials)
+
+
+გენეტიკური გენეტიკვოსი Д℞.ug ლი. ბ.
