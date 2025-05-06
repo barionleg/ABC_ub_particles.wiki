@@ -1,5 +1,9 @@
 ## [Welcome to the ABC_ub_particles_WKT_Strings wiki!](https://github.com/barionleg/ABC_ub_particles/wiki)
 
+mendelian action blogo view : L:\Clones_github\ABC_ub_particles-master\ABC_ub_particles-master
+
+associated: L:\Clones_github\angular-gauge-gh-pages\angular-gauge-gh-pages
+
 ### med [i.b.stalin.css](https://github.com/barionleg/ABC_ub_particles/blob/master/ibstalin.css) scriptet
 
 https://en.wikipedia.org/wiki/Well-known_text_representation_of_geometry
