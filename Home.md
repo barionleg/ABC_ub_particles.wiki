@@ -6,6 +6,10 @@ associated: L:\Clones_github\angular-gauge-gh-pages\angular-gauge-gh-pages
 
 fixed: L:\Clones_github\ABC_ub_particles-master
 
+to get codes
+
+https://github.com/aibolem/mendross/wiki
+
 ### med [i.b.stalin.css](https://github.com/barionleg/ABC_ub_particles/blob/master/ibstalin.css) scriptet
 
 https://en.wikipedia.org/wiki/Well-known_text_representation_of_geometry
