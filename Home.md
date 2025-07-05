@@ -6,6 +6,8 @@
 
 D'wARpgoNauTiLjus version:
 
+D'вARpgoNauTiLjus  *СТАЯR g'вОРД©*
+
 https://barionleg.github.io/ABC_ub_particles/parisdb.html
 
 ![image](https://github.com/user-attachments/assets/804bd9ec-ddb0-4431-b99b-baf6991fb43f)
