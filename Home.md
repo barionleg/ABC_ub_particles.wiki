@@ -6,7 +6,7 @@
 
 D'wARpgoNauTiLjus version:
 
-D'вARpgoNauTiLjus  *СТАЯR g'вОРД©*
+D'вARpgoNauTiLjus  *СㅊАЯR g'вÅРД©ი*
 
 https://barionleg.github.io/ABC_ub_particles/parisdb.html
 
