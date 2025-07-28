@@ -1,5 +1,14 @@
 ## [Welcome to the ABC_ub_particles_WKT_Strings wiki!](https://github.com/barionleg/ABC_ub_particles/wiki)
 
+<img width="260" height="260" alt="bård3jsgalli" src="https://github.com/user-attachments/assets/243be565-6fc6-4be9-b839-406daccfb2dc" />
+
+<img width="204" height="111" alt="Image_001" src="https://github.com/user-attachments/assets/e441b9ee-1149-4ebb-964f-ef9e5d7dc002" />
+
+
+© 2025 ლი ბარდაველიძე Men'de'Lёv 
+
+http://iklm.rf.gd/
+
 [now you can play with Opacity:](https://barionleg.github.io/leaflet.control.opacity/) https://barionleg.github.io/leaflet.control.opacity/
 
 ![image](https://github.com/user-attachments/assets/cae94eb0-3ad1-4b66-9402-b8dfc7ed3e59)
