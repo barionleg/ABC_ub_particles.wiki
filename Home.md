@@ -13,6 +13,13 @@ http://iklm.rf.gd/
 
 ![image](https://github.com/user-attachments/assets/cae94eb0-3ad1-4b66-9402-b8dfc7ed3e59)
 
+https://github.com/barionleg/leaflet.control.opacity/wiki
+
+https://barionleg.github.io/leaflet.control.opacity/isocaunuc2.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/9f0c83ea-c97d-4d9a-928b-c3cb57462b3a" />
+
+
 D'wARpgoNauTiLjus version:
 
 D'вARpgoNauTiLjus  *СㅊАЯR g'вÅРД©ი*
