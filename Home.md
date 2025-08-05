@@ -190,3 +190,16 @@ file:///E:/Users/***/Pictures/Solar%20Audio/Submarine/TexColourt.html
 
 [![image](https://github.com/user-attachments/assets/4e61b9f4-13f2-4a30-9468-ed1f29160b15)
 ](http://www.architectrichardengland.com/index.php/about/)
+
+
+# ASCII TbIiC
+
+20250805 next day of new oPpaeraci_O\I system
+
+https://barionleg.github.io/ABC_ub_particles/assets/tbIicsAP.html
+
+<img width="1366" height="768" alt="{092259D4-4622-403E-BCAD-A73BF7D2AD1D}" src="https://github.com/user-attachments/assets/20a50e4e-b532-4153-bafb-e5f55b2d881e" />
+
+
+<img width="1366" height="768" alt="{842E59A9-94CC-4BA6-8528-5CAC7BC1F747}" src="https://github.com/user-attachments/assets/0fb8c99a-9d5a-42bb-a1d5-783534d358ce" />
+
