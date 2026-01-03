@@ -5,7 +5,9 @@
 <img width="204" height="111" alt="Image_001" src="https://github.com/user-attachments/assets/e441b9ee-1149-4ebb-964f-ef9e5d7dc002" />
 
 
-© 2025 ლი ბარდაველიძე Men'de'Lёv 
+## https://barionleg.github.io/ABC_ub_particles/
+
+[© 2026 ლი ბარდაველიძე Men'de'Lёv](https://barionleg.github.io/ABC_ub_particles/) 
 
 http://iklm.rf.gd/
 
