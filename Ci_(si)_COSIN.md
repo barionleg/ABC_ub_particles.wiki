@@ -40,3 +40,10 @@ lokalt:  L:\Users\**\Documents\VACUUM CLEANER Model SHSS 18 B1 359922
 
 silvercrest VACUUM CLEANER Model: SHSS 18 B1 359922 pinout
 
+[List_of_formulae_involving_π](https://en.wikipedia.org/wiki/List_of_formulae_involving_%CF%80)
+
+https://en.wikipedia.org/wiki/List_of_formulae_involving_π
+
+how much you Pi it anyway are ირი (iRµ uRi), but für mir esst egal ...
+
+[FrüER](http://iklm.rf.gd/)  (man & nation (ER_ი, same ER_u by IPACLI) whos lifemind are wemen and those wellness) & on d'bARgenetic stage remembærungs  ...
