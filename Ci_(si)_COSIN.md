@@ -34,3 +34,9 @@ int main() {
 ```
 
 
+lokalt:  L:\Users\**\Documents\VACUUM CLEANER Model SHSS 18 B1 359922
+
+распиновка пылесоса silvercrest VACUUM CLEANER Model SHSS 18 B1 359922
+
+silvercrest VACUUM CLEANER Model: SHSS 18 B1 359922 pinout
+
